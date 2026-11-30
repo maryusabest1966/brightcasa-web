@@ -6,3 +6,5 @@ credentials.json
 *.key
 .credentials
 .emergent/
+
+/SMS-POLICY-REVIEW-2026-11-30.json

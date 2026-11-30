@@ -6,17 +6,14 @@
   <title>GetSorted Privacy Policy — BrightCasa</title>
   <meta name="description" content="GetSorted Privacy Policy. How BrightCasa collects, uses, and protects information in the GetSorted app, including Recently Deleted recovery, Cloudinary photo delivery, AI processing, and account deletion.">
   <link rel="icon" type="image/svg+xml" href="/brightcasa-favicon.svg?v=2">
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=2">
-  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=2">
-  <link rel="shortcut icon" href="/favicon.ico?v=2">
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="manifest" href="/site.webmanifest">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400&family=Manrope:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <link rel="stylesheet" href="assets/css/sms-policy.css">
 </head>
 <body>
+  <a class="policy-skip" href="#policy-content">Skip to policy</a>
   <header class="site-header">
     <div class="container">
       <nav class="site-nav">
@@ -33,12 +30,14 @@
     </div>
   </header>
 
-  <main>
+  <main id="policy-content" tabindex="-1">
     <div class="container">
 
       <section class="page-heading">
         <h1>GetSorted<span class="tm">&#8482;</span> Privacy Policy</h1>
         <p class="policy-effective">Effective Date: September 6, 2026</p>
+        <p class="sms-status">SMS addition updated November 30, 2026. The private pilot is not publicly available. The addition below applies only when GetSorted enables this optional feature for an invited owner.</p>
+        <p><a href="#sms-item-lookup">Read the SMS Text Item Lookup section</a></p>
       </section>
 
       <section class="policy-body">
@@ -111,11 +110,12 @@
           <li>Emergent integrations for AI routing and integration.</li>
           <li>Google Gemini for AI processing.</li>
           <li>OpenAI for AI processing.</li>
+          <li>Twilio and mobile carriers for the optional private Text Item Lookup pilot, when enabled. See Section 17.</li>
         </ul>
         <p>These providers may process technical metadata needed to operate and secure the service, such as timestamps, request identifiers, request paths and status codes, IP addresses, errors, diagnostics, and security-related information. Each provider handles information under its own service terms and security practices.</p>
 
         <h2>8. Data Sharing, Analytics, Advertising, and Tracking</h2>
-        <p>We share information with service providers only as reasonably necessary to operate GetSorted, deliver requested features (such as data storage, image delivery, AI assistance, and password-reset emails), and maintain security.</p>
+        <p>We share information with service providers only as reasonably necessary to operate GetSorted, deliver requested features (such as data storage, image delivery, AI assistance, password-reset emails, and optional Text Item Lookup), and maintain security.</p>
         <p>Based on the current implementation, GetSorted does not:</p>
         <ul>
           <li>Sell your personal information.</li>
@@ -130,6 +130,7 @@
 
         <h2>9. Data Retention and Recently Deleted</h2>
         <p>We retain information for as long as reasonably necessary to operate GetSorted, provide requested features, comply with legal obligations, resolve disputes, enforce agreements, and maintain security and reliability. Different types of information may be retained for different periods depending on their purpose and applicable legal requirements.</p>
+        <p>Text Item Lookup setup, consent, connection and security records follow the specific private-pilot retention described in Section 17. That section also explains provider copies that may be retained indefinitely; the inventory Recently Deleted period does not apply to SMS technical history.</p>
         <p>When you delete a room or area, container, item, or an individual photo from within GetSorted, that content generally enters a Recently Deleted recovery period of approximately seven days.</p>
         <ul>
           <li>During the recovery period, eligible deleted content is not immediately removed from all storage, and you can restore it in the app.</li>
@@ -141,9 +142,10 @@
         <p>Progress / Before &amp; After records follow a separate deletion path from the inventory Recently Deleted recovery system described above. In the current version, deleting a Progress record requires confirmation and is permanent when confirmed; it does not enter Recently Deleted. Deleting an unfinished Progress record removes its stored Before image, and deleting a completed Progress record removes both the stored Before image and the current After image. Deleting a Progress record does not delete or alter the associated Organizing Coach conversation. Saved Progress records and their associated stored photos otherwise remain available until you delete the Progress record, delete your account, or retention is otherwise no longer necessary.</p>
 
         <h2>10. User Choices and Controls</h2>
+        <p>SMS is optional and separate from marketing and email preferences. If you join the private Text Item Lookup pilot, you can reply STOP or disconnect the phone in GetSorted; Section 17 explains these choices and their retention limits.</p>
         <p>You can review, add, edit, or delete inventory content within the app. You can restore or, where offered, permanently remove content in the Recently Deleted area during its recovery period. You can also delete your GetSorted account entirely, as described in Section 11.</p>
         <p>For Progress / Before &amp; After records, you can choose to save an Organizing Coach photo as a Before image, add an After photo, replace the current After photo, save a completed comparison image to your device, share a completed comparison image through your device's native sharing tools, and permanently delete a Progress record after confirmation.</p>
-        <p>GetSorted does not currently provide a self-service data-export tool. Saving a Before &amp; After comparison image to your device is a user-requested image save and is not a full-account data export. If you have questions about the information associated with your account, contact us using the details in Section 14.</p>
+        <p>Depending on your app version and available features, GetSorted may offer PDF or CSV exports of selected inventory in Settings &gt; Export &amp; Reports. These exports, and saving a Before &amp; After comparison image, are not a complete backup of your account, photos, settings or service configuration. For questions about information associated with your account, contact us using the details in Section 16.</p>
 
         <h2>11. Account Deletion</h2>
         <p>You can delete your GetSorted account from within the app by going to:</p>
@@ -156,7 +158,7 @@
           <li>The authenticated session is cleared on the device.</li>
         </ul>
         <p>Account deletion depends on the availability and successful response of the services involved in completing the process. GetSorted is designed to avoid reporting account deletion as complete when required remote photo cleanup fails.</p>
-        <p>Some information may remain temporarily in provider logs, caches, backups, security or fraud-prevention records, or records we are required to keep by law. Removal from those systems occurs according to each provider's practices and applicable legal requirements, and is not guaranteed to happen immediately.</p>
+        <p>Some information may remain in provider logs, caches, backups, security or fraud-prevention records, or records we are required to keep by law. Removal from those systems occurs according to each provider's practices and applicable legal requirements, and is not guaranteed to happen immediately. For SMS, provider backup storage may be indefinite, as described in Section 17 of the policy below.</p>
         <p>Deleting an individual item, container, room, or photo outside of the full account-deletion process participates in the Recently Deleted recovery system described in Section 9, and remotely hosted image cleanup for those objects may take additional time to appear in provider caches, logs, and backups.</p>
 
         <h2>12. Security</h2>
@@ -181,6 +183,10 @@
           <a href="mailto:support@brightcasa.co">support@brightcasa.co</a>
         </address>
 
+        <h2 id="sms-item-lookup">17. SMS Text Item Lookup — private pilot</h2>
+        <div class="sms-reviewed-copy"><p>When you opt in to Text Item Lookup, BrightCasa processes your phone number, GetSorted account identifier, selected Property identifier, consent wording/version and time, setup and disconnection status, incoming questions, short replies, message identifiers and delivery information. This supports phone connection, access checks, item lookup, message delivery, duplicate prevention, abuse prevention and support.</p><p>Twilio and mobile carriers process full phone numbers, message contents and delivery information to provide SMS. As checked on November 28, 2026, the Twilio account for this pilot has a 400-day message-log access window and backup storage enabled; Twilio says that backup storage can retain messaging data indefinitely. The 400-day window is not a deletion deadline. Twilio and carriers may also retain records under their policies and applicable obligations. SMS messages also remain on your phone or linked devices according to your device settings. Stopping texts or deleting your GetSorted account does not automatically remove those provider or device copies.</p><p>Mobile numbers, SMS opt-in information and consent are not sold or shared with third parties or affiliates for marketing or promotional purposes. Messaging providers process them as needed to operate the requested service. SMS consent is separate from email and marketing preferences.</p><p>Lookup is limited to the Property you connected and your current authorized owner access. A reply can reveal an item name and its saved Room and Container. The service does not add the Property&#x27;s street-address field, detailed Notes or photos to pilot replies. Names can still contain information you entered. Replies may be visible on lock screens and linked devices.</p><p>During this private pilot, GetSorted&#x27;s text-lookup database keeps minimal setup, consent, connection and security records while your account exists, with no scheduled automatic cleanup. These records include account and Property identifiers, consent version and time, protected phone fingerprints, the last four digits while connected, hashed setup and message identifiers, connection or opt-out status, rate counters and timestamps. These database records do not contain full phone numbers, message bodies, replies, photos or detailed Notes.</p><p>The one-time setup code expires after ten minutes; expiry does not delete the stored technical records. Replying STOP or disconnecting in GetSorted ends text lookup, but does not erase all setup, consent, opt-out or security records. Records that remain are included in GetSorted&#x27;s account-deletion process and are removed when that process completes successfully. Your existing inventory stays in your account when you disconnect texting.</p><p>Contact support@brightcasa.co with privacy or deletion questions.</p></div>
+        <p>This item-name lookup does not send SMS questions or inventory to an AI model. It is separate from the photo and AI-assisted features described in Section 5.</p>
+
       </section>
     </div>
   </main>
@@ -198,7 +204,7 @@
       <p>Foley, Alabama</p>
       <p><a href="mailto:hello@brightcasa.co">hello@brightcasa.co</a></p>
     </div>
-    <p><a href="privacy.html">Privacy Policy</a></p>
+    <p><a href="/getsorted-terms">GetSorted Terms of Use</a> · <a href="/getsorted-privacy">GetSorted Privacy Policy</a> · <a href="/getsorted-sms-consent">SMS consent development evidence</a></p>
     <p>&copy; 2026 BrightCasa LLC. All rights reserved.</p>
   </footer>
 </body>

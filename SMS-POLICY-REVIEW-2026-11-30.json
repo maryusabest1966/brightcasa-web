@@ -1,0 +1,17 @@
+{
+  "getsorted-sms-consent.html": {
+    "local_links": "pass",
+    "active_content": [],
+    "sha256": "4321be0682185d0f0c69d66b2e272bcfdad3a6848814756c7f7ff526758e4d2e"
+  },
+  "getsorted-privacy.html": {
+    "local_links": "pass",
+    "active_content": [],
+    "sha256": "bdededf1ea9e959c29a812d4b665c9f4afe1ad99834fabff99c2a2a3dab9c751"
+  },
+  "getsorted-terms.html": {
+    "local_links": "pass",
+    "active_content": [],
+    "sha256": "fe9eeff3b35eaac186d8363cb19039a2c3731b5ed7965a8e47246018e44a205a"
+  }
+}

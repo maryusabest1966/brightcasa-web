@@ -35,7 +35,8 @@
 
       <section class="page-heading">
         <h1>GetSorted<span class="tm">&#8482;</span> Privacy Policy</h1>
-        <p class="policy-effective">Effective Date: September 6, 2026</p>
+        <p class="policy-effective">Effective Date: December 7, 2026</p>
+        <p>AI processing, provider retention, deletion, and security disclosures updated following Emergent's December 7, 2026 confirmation.</p>
         <p class="sms-status">SMS addition updated November 30, 2026. The private pilot is not publicly available. The addition below applies only when GetSorted enables this optional feature for an invited owner.</p>
         <p><a href="#sms-item-lookup">Read the SMS Text Item Lookup section</a></p>
       </section>
@@ -88,7 +89,8 @@
         <p>Photos are uploaded to Cloudinary, which GetSorted uses for image hosting and delivery. Photos are delivered through URL-based links. Those links are not intended as public listings, but a person who obtains a valid photo URL may be able to access that image.</p>
         <p>When you use an AI-assisted feature, GetSorted may send image data and related prompts through the GetSorted backend, Emergent integrations, and one or more underlying AI providers, currently Google Gemini and OpenAI. AI processing supports features such as identifying items, suggesting names, categorizing content, drafting descriptions, tags, quantities, and other inventory details, and preparing photo-review results.</p>
         <p>AI-generated suggestions can be incomplete or inaccurate. You should review AI-assisted suggestions before relying on them.</p>
-        <p>Provider retention, logging, caching, and security practices are governed by each provider's service terms and configuration and can vary over time. We do not represent that any provider retains nothing, deletes data immediately, or excludes inputs from any particular use under their own terms.</p>
+        <p><strong>AI request records.</strong> Emergent confirmed on December 7, 2026 that requests using its Universal API Key pass through Emergent before reaching the AI provider. Emergent keeps request content, including submitted images and prompts, model responses, and usage details such as model, time, and cost. Emergent says it uses these records for billing, troubleshooting, and misuse prevention, restricts access to a small number of authorized team members, and stores them in a usage database and a copy in an Amazon Web Services storage bucket in the United States. Emergent reports that this route does not use a response cache. These retained request records are separate from any inventory or Progress record you choose to save in GetSorted. See Sections 9 and 11 for retention and deletion limits.</p>
+        <p><strong>Model training and provider retention.</strong> Emergent states that its <a href="https://app.emergent.sh/dpa">Data Processing Agreement</a> prohibits Emergent from using Customer Personal Data to train AI models and requires it to contractually prohibit its AI-model subprocessors from doing so. This restriction does not mean that content is not logged or retained. Google and OpenAI may also keep content for abuse monitoring and other purposes under the applicable service terms and configuration. See <a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI's API data controls</a> and <a href="https://ai.google.dev/gemini-api/terms">Google's Gemini API terms</a>. No zero-data-retention arrangement is established for GetSorted's current Emergent route.</p>
         <p>Organizing Coach and Progress photos. Photos you submit to Organizing Coach may be kept temporarily on your device or processed as needed to provide Coach guidance. Coach photos are not added to your permanent GetSorted inventory or to your Progress collection unless you explicitly choose to save them. If you choose Save as Before, GetSorted creates a durable Progress record and stores the saved image; you may later add an After photo, or replace the current After photo. Saving a photo to Progress does not by itself trigger additional AI analysis.</p>
 
         <h2>6. Local Device Storage</h2>
@@ -107,7 +109,7 @@
           <li>MongoDB for database services.</li>
           <li>Cloudinary for image upload, hosting, and delivery.</li>
           <li>Resend for password-reset email delivery.</li>
-          <li>Emergent integrations for AI routing and integration.</li>
+          <li>Emergent integrations for AI routing, integration, and retention of AI request records as described in Section 5.</li>
           <li>Google Gemini for AI processing.</li>
           <li>OpenAI for AI processing.</li>
           <li>Twilio and mobile carriers for the optional private Text Item Lookup pilot, when enabled. See Section 17.</li>
@@ -130,6 +132,7 @@
 
         <h2>9. Data Retention and Recently Deleted</h2>
         <p>We retain information for as long as reasonably necessary to operate GetSorted, provide requested features, comply with legal obligations, resolve disputes, enforce agreements, and maintain security and reliability. Different types of information may be retained for different periods depending on their purpose and applicable legal requirements.</p>
+        <p><strong>Emergent AI records.</strong> Emergent reports no fixed deletion period for its retained AI request records while BrightCasa's Emergent account remains active. Those records may therefore remain after you delete an item, photo, conversation, or your GetSorted account. Emergent states that its DPA specifies a period of 45 days after deletion of the Emergent account; that refers to BrightCasa's account with Emergent, not your individual GetSorted account, and is not a promised deletion deadline for your GetSorted content. Emergent accepts workspace-deletion requests through its privacy team. We have not verified an automatic individual-user deletion process or a specific deletion deadline for those provider records.</p>
         <p>Text Item Lookup setup, consent, connection and security records follow the specific private-pilot retention described in Section 17. That section also explains provider copies that may be retained indefinitely; the inventory Recently Deleted period does not apply to SMS technical history.</p>
         <p>When you delete a room or area, container, item, or an individual photo from within GetSorted, that content generally enters a Recently Deleted recovery period of approximately seven days.</p>
         <ul>
@@ -159,10 +162,12 @@
         </ul>
         <p>Account deletion depends on the availability and successful response of the services involved in completing the process. GetSorted is designed to avoid reporting account deletion as complete when required remote photo cleanup fails.</p>
         <p>Some information may remain in provider logs, caches, backups, security or fraud-prevention records, or records we are required to keep by law. Removal from those systems occurs according to each provider's practices and applicable legal requirements, and is not guaranteed to happen immediately. For SMS, provider backup storage may be indefinite, as described in Section 17 of the policy below.</p>
+        <p><strong>Deleting your GetSorted account does not automatically erase AI request records already retained by Emergent, Google, or OpenAI.</strong> Emergent's records can remain while BrightCasa's Emergent account is active, as explained in Section 9. Contact <a href="mailto:support@brightcasa.co">support@brightcasa.co</a> to request help with provider-held information. We cannot promise immediate or complete deletion from provider systems, and provider retention requirements and applicable legal exceptions may apply.</p>
         <p>Deleting an individual item, container, room, or photo outside of the full account-deletion process participates in the Recently Deleted recovery system described in Section 9, and remotely hosted image cleanup for those objects may take additional time to appear in provider caches, logs, and backups.</p>
 
         <h2>12. Security</h2>
         <p>We use reasonable technical and organizational measures designed to protect information. For example, GetSorted stores a one-way password hash rather than your plaintext password.</p>
+        <p><strong>Current AI processing protections and limits.</strong> Emergent reports encryption for its usage database and AES-256 server-side encryption for its AWS storage-bucket copy. Connections from the GetSorted backend to Emergent and from Emergent's gateway to Google and OpenAI use HTTPS. Emergent also reports that one internal transfer between its services is not separately encrypted. AI processing requires service providers to access submitted content; GetSorted does not provide end-to-end encryption that prevents those providers from reading it. These provider statements are not a claim that every processing step is encrypted or independently audited by BrightCasa.</p>
         <p>Password reset uses your email address to send a temporary reset link generated as a token. The reset token is stored in hashed form in the application database, is delivered to you through Resend, and generally expires after approximately one hour.</p>
         <p>No method of electronic storage or transmission is completely secure, and we cannot guarantee absolute security.</p>
 
@@ -204,7 +209,14 @@
       <p>Foley, Alabama</p>
       <p><a href="mailto:hello@brightcasa.co">hello@brightcasa.co</a></p>
     </div>
-    <p><a href="/getsorted-terms">GetSorted Terms of Use</a> · <a href="/getsorted-privacy">GetSorted Privacy Policy</a> · <a href="/getsorted-sms-consent">SMS consent development evidence</a></p>
+    <nav class="footer-legal" aria-label="Legal policies">
+      <a href="/privacy">Website Privacy Policy</a>
+      <a href="/getsorted-privacy">GetSorted Privacy Policy</a>
+      <a href="/getsorted-terms">GetSorted Terms of Use</a>
+      <a href="/noterobin-privacy">NoteRobin Privacy Policy</a>
+      <a href="/noterobin-terms">NoteRobin Terms of Use</a>
+    </nav>
+    <p><a href="/getsorted-sms-consent">SMS consent development evidence</a></p>
     <p>&copy; 2026 BrightCasa LLC. All rights reserved.</p>
   </footer>
 </body>

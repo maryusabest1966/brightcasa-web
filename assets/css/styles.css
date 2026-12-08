@@ -1034,3 +1034,14 @@ a.badge:focus-visible {
 .noterobin-beta-button { background: #1D6E69; }
 .noterobin-beta-button:hover { background: #15534F; }
 .noterobin-beta-button:focus-visible { outline: 3px solid #1D6E69; outline-offset: 4px; }
+
+/* Shared legal links wrap on small screens. */
+.footer-legal {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1rem;
+  max-width: 72rem;
+  margin: 0.75rem auto;
+  font-size: 0.9rem;
+}
